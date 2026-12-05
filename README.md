@@ -8,6 +8,12 @@ End-to-end analysis of **~100,000 orders** from Olist, a Brazilian e-commerce ma
 
 ## 📊 Power BI Dashboard
 
+**▶️ Live demo — filtering by year, review score, product category and payment type:**
+
+![Olist Power BI Dashboard demo](PowerBI-Dashboard/Olist_PowerBI_Dashboard_Demo.gif)
+
+**Full dashboard:**
+
 ![Olist Power BI Dashboard](PowerBI-Dashboard/Olist_PowerBI_Dashboard.png)
 
 📥 **[Download the Power BI file (.pbix)](https://github.com/Ameya-DA17/Excel_Olist-Store-Analysis/releases/download/v1.0/Power.BI.Olist.E-commerce.Project.Dashboard.pbix)** — one click, opens in Power BI Desktop
@@ -63,6 +69,7 @@ End-to-end analysis of **~100,000 orders** from Olist, a Brazilian e-commerce ma
 
 ```
 ├── PowerBI-Dashboard/
+│   ├── Olist_PowerBI_Dashboard_Demo.gif
 │   └── Olist_PowerBI_Dashboard.png   (.pbix file → see Releases)
 ├── Excel-Dashboard/
 │   └── Olist_Excel_Dashboard_Demo.mp4
