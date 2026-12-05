@@ -14,6 +14,8 @@ End-to-end analysis of **~100,000 orders** from Olist, a Brazilian e-commerce ma
 
 ## 📈 Excel Dashboard
 
+![Olist Excel Dashboard demo](Excel-Dashboard/Olist_Excel_Dashboard_Demo.gif)
+
 📥 **[Download the Excel workbook (.xlsx)](https://github.com/Ameya-DA17/Excel_Olist-Store-Analysis/releases/download/v1.0/Excel_Group_Project_Olist.xlsx)** — KPI sheets, pivot tables, Power Pivot data model and dashboard
 
 🎥 [Watch the Excel dashboard walkthrough (video)](Excel-Dashboard/Olist_Excel_Dashboard_Demo.mp4)
@@ -68,6 +70,7 @@ End-to-end analysis of **~100,000 orders** from Olist, a Brazilian e-commerce ma
 │   ├── Olist_PowerBI_Dashboard_Demo.gif
 │   └── Olist_PowerBI_Dashboard.png   (.pbix file → see Releases)
 ├── Excel-Dashboard/
+│   ├── Olist_Excel_Dashboard_Demo.gif
 │   └── Olist_Excel_Dashboard_Demo.mp4
 ├── Presentation/
 │   └── Olist_Store_Analysis.pptm
