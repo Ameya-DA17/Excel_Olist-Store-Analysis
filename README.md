@@ -10,7 +10,7 @@ End-to-end analysis of **~100,000 orders** from Olist, a Brazilian e-commerce ma
 
 ![Olist Power BI Dashboard](PowerBI-Dashboard/Olist_PowerBI_Dashboard.png)
 
-📥 [Download the Power BI file (.pbix)](https://github.com/Ameya-DA17/Excel_Olist-Store-Analysis/releases/latest) — available under **Releases** (file is >100 MB)
+📥 **[Download the Power BI file (.pbix)](https://github.com/Ameya-DA17/Excel_Olist-Store-Analysis/releases/download/v1.0/Power.BI.Olist.E-commerce.Project.Dashboard.pbix)** — one click, opens in Power BI Desktop
 
 ## 📈 Excel Dashboard
 
